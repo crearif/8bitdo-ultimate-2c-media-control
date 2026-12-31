@@ -1,5 +1,3 @@
-# 8bitdo-ultimate-2c-media-control
-Control background media playback and system volume on Windows using 8BitDo Ultimate 2C L4/R4 buttons (AutoHotkey v2)
 # 8BitDo Ultimate 2C — Background Media & Volume Control (AutoHotkey v2)
 
 A lightweight **AutoHotkey v2** script that lets you control background media playback and system volume on Windows 10/11 using an **8BitDo Ultimate 2C** (or any XInput-compatible controller)—without leaving your game or active window.
